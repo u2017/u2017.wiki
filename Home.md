@@ -1,3 +1,4 @@
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <h3>
 <a id="user-content-一键翻墙--简单快速的翻墙软件--即时更新" </a>一键翻墙 ✪ 简单快速的翻墙软件 ✪ 即时更新</h3>
 
